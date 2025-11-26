@@ -6,7 +6,7 @@
     text-decoration: none;
 }
 
-nav{
+nav .nevber{
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -21,7 +21,7 @@ nav ul li{
    list-style: none;
 }
 
-nav ul li a{
+nav ul li a .nav-link{
     text-decoration: none;
     display: inline-block;
     color: black;
@@ -69,6 +69,7 @@ header img{
 }
 .hire a{
     color: white;
+    text-decoration: none;
 }
 .fa-paper-plane{
     font-size: 15px;

@@ -21,11 +21,11 @@ nav ul li{
    list-style: none;
 }
 
-nav ul li a .nav-link{
+.nav-link{
     text-decoration: none;
     display: inline-block;
     color: black;
-    font-weight: 600;
+    font-weight: 600 !important;
 }
 .logo{
     font-weight: 700;

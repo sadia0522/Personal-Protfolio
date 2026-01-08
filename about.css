@@ -12,8 +12,7 @@ nav{
     align-items: center;
     justify-content: space-between;
     gap: 1rem;
-    padding: 0.6rem 3rem;
- 
+   padding: 0.6rem 1rem;
 }
 .nav-toggle{
     display: none;
@@ -23,7 +22,7 @@ nav{
     font-size: 25px;
     cursor: pointer;
 }
-nav,ul{
+nav ul{
     display: flex;
     gap: 3rem;
 } 
@@ -42,7 +41,7 @@ nav ul li a{
     font-size: 50px;
     color:#EF7722;
 }
-nav ul li a:hover{
+.navbar ul li a:hover{
     transition: .5s;
     color: #FAA533;
 }
@@ -50,8 +49,10 @@ nav ul li a:hover{
     text-decoration: none;
     color: white;
 }
+
 .scroll{
     height: 70vh;
+    
     display: flex;
     justify-content: center;
     padding-top: 120px;
@@ -60,6 +61,7 @@ nav ul li a:hover{
     background-repeat: no-repeat;
     background-position: bottom right;
     background-size: 400px 400px;
+    
 
 }
 
@@ -67,8 +69,8 @@ nav ul li a:hover{
     padding: 80px 0px;
     display: flex;
     flex-wrap: wrap;
-    justify-content: center;
-    gap: 50px;
+    justify-content: space-between;
+  
     background-color: rgba(244, 218, 184, 0.153);
    
 }
@@ -91,18 +93,25 @@ nav ul li a:hover{
     gap: 30px;
    
 }
-.bio2 h1{
+.bio2 h2{
+    max-width: 50%;
     font-size: 45px;
     font-weight: 700;
-     padding: 0px 0px 0px 16px;
+    padding: 0px 0px 0px 16px;
     margin: 0px 0px 0px 16px;
  
 }
 .bio2 p{
     font-size: 16px;
     padding-left: 16px;
-    margin: 0px 16px 0px 16px;
+    margin: 0px 16px 0px 8px;
  
+}
+.bullet-point{
+    display: flex;
+    margin-left: 18px;
+
+   
 }
 .fa-circle-check{
     font-size: 25px;
@@ -247,6 +256,7 @@ nav ul li a:hover{
     padding: 50px 0px;
     display: flex;
     justify-content: space-evenly;
+    flex-wrap: wrap;
     gap: 100px;
     text-align: center;
    
@@ -305,8 +315,12 @@ footer{
     color: rgb(143, 151, 154);
      transition: .3s;
 }
-
-
+.page-wrapper{
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+  
+}
 
 @media(max-width:991px){
     .nav-toggle{
@@ -329,12 +343,12 @@ footer{
 }
 @media (max-width:1250px) {
       #story{
-        flex-direction: column;
         justify-content: center;
         align-items: center;
     
 }
 }
+
 @media (max-width:575px) {
     .scroll{
             width: 100%;
@@ -351,6 +365,23 @@ footer{
     }
     .footer2{
         align-items: center;
+    }
+
+}
+@media(max-width:575px){
+    .skill li{
+        padding: 5px;
+    }
+    .bullet-point{
+        text-align: start;
+    }
+    .sub-title{
+        text-align: center;
+    }
+    .bio2 h2{
+        text-align: center;
+        font-size: 35px;
+
     }
 
 }

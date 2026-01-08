@@ -32,7 +32,7 @@ nav ul li{
     font-size: 50px;
     color:#EF7722;
 }
-nav ul li a:hover{
+.navbar ul li a:hover{
     transition: .5s;
     color: #FAA533;
      
